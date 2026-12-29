@@ -1,0 +1,336 @@
+[
+  {
+    "id": "L1-01",
+    "part": "Part 1 · Photographs",
+    "type": "listening",
+    "audio": "A woman is typing on a laptop at a desk.",
+    "question": "Which statement best describes the picture?",
+    "options": [
+      "A woman is typing on a laptop.",
+      "A woman is serving a customer.",
+      "A woman is repairing a printer.",
+      "A woman is opening a window."
+    ],
+    "answer": 0,
+    "explanation": "The sentence describes a woman typing on a laptop. Focus on the action verb “typing”."
+  },
+  {
+    "id": "L1-02",
+    "part": "Part 1 · Photographs",
+    "type": "listening",
+    "audio": "Several bicycles are parked beside a building.",
+    "question": "Which statement best describes the picture?",
+    "options": [
+      "The bicycles are being washed.",
+      "The bicycles are parked beside a building.",
+      "A man is riding a bicycle.",
+      "The bicycles are inside a store."
+    ],
+    "answer": 1,
+    "explanation": "“Are parked” describes the position of the bicycles."
+  },
+  {
+    "id": "L2-01",
+    "part": "Part 2 · Question–Response",
+    "type": "listening",
+    "audio": "When will the new catalog be available?",
+    "question": "Choose the most appropriate response.",
+    "options": [
+      "It should arrive by Friday.",
+      "The catalog is very colorful.",
+      "I ordered a new desk."
+    ],
+    "answer": 0,
+    "explanation": "The question asks about time. “By Friday” gives a relevant time."
+  },
+  {
+    "id": "L2-02",
+    "part": "Part 2 · Question–Response",
+    "type": "listening",
+    "audio": "Who is leading tomorrow's training session?",
+    "question": "Choose the most appropriate response.",
+    "options": [
+      "In the main conference room.",
+      "Ms. Patel from Human Resources.",
+      "It lasts about two hours."
+    ],
+    "answer": 1,
+    "explanation": "“Who” asks for a person, so Ms. Patel is the best response."
+  },
+  {
+    "id": "L2-03",
+    "part": "Part 2 · Question–Response",
+    "type": "listening",
+    "audio": "Would you mind sending me the updated schedule?",
+    "question": "Choose the most appropriate response.",
+    "options": [
+      "Not at all. I'll send it now.",
+      "The train leaves at six.",
+      "It was updated last month."
+    ],
+    "answer": 0,
+    "explanation": "“Would you mind…?” is a polite request. “Not at all” means the speaker is willing."
+  },
+  {
+    "id": "L3-01",
+    "part": "Part 3 · Conversations",
+    "type": "listening",
+    "audio": "Man: Have you finished reviewing the sales report? Woman: Almost. I need to check the figures from the northern region. Man: Please send it to me before the client meeting at two.",
+    "passage": "Man: Have you finished reviewing the sales report?\nWoman: Almost. I need to check the figures from the northern region.\nMan: Please send it to me before the client meeting at two.",
+    "question": "What does the woman still need to do?",
+    "options": [
+      "Book a meeting room.",
+      "Check some figures.",
+      "Call a new client.",
+      "Print the sales report."
+    ],
+    "answer": 1,
+    "explanation": "She says she needs to check the figures from the northern region."
+  },
+  {
+    "id": "L3-02",
+    "part": "Part 3 · Conversations",
+    "type": "listening",
+    "audio": "Man: Have you finished reviewing the sales report? Woman: Almost. I need to check the figures from the northern region. Man: Please send it to me before the client meeting at two.",
+    "passage": "Man: Have you finished reviewing the sales report?\nWoman: Almost. I need to check the figures from the northern region.\nMan: Please send it to me before the client meeting at two.",
+    "question": "When is the client meeting?",
+    "options": [
+      "At 10 a.m.",
+      "At noon.",
+      "At 2 p.m.",
+      "At 4 p.m."
+    ],
+    "answer": 2,
+    "explanation": "The man says the client meeting is at two."
+  },
+  {
+    "id": "L4-01",
+    "part": "Part 4 · Talks",
+    "type": "listening",
+    "audio": "Good morning, passengers. The 8:40 train to Bristol has been delayed due to a signal problem. It is now expected to depart at 9:10. We apologize for the inconvenience.",
+    "passage": "Good morning, passengers. The 8:40 train to Bristol has been delayed due to a signal problem. It is now expected to depart at 9:10. We apologize for the inconvenience.",
+    "question": "Why has the train been delayed?",
+    "options": [
+      "Because of bad weather.",
+      "Because of a signal problem.",
+      "Because the driver is ill.",
+      "Because of maintenance at the station."
+    ],
+    "answer": 1,
+    "explanation": "The announcement directly states that a signal problem caused the delay."
+  },
+  {
+    "id": "R5-01",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "The marketing team will ______ the campaign results at Friday's meeting.",
+    "options": [
+      "discuss",
+      "discussion",
+      "discussed",
+      "discussing"
+    ],
+    "answer": 0,
+    "explanation": "After “will”, use the base form of the verb: “will discuss”."
+  },
+  {
+    "id": "R5-02",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "All visitors must wear an identification badge ______ entering the research facility.",
+    "options": [
+      "during",
+      "before",
+      "although",
+      "unless"
+    ],
+    "answer": 1,
+    "explanation": "“Before entering” means prior to entering. It fits the meaning and grammar."
+  },
+  {
+    "id": "R5-03",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "The proposal was ______ approved by the board of directors.",
+    "options": [
+      " final",
+      "finally",
+      "finalize",
+      "finality"
+    ],
+    "answer": 1,
+    "explanation": "An adverb is needed to modify “approved”. “Finally” is the adverb."
+  },
+  {
+    "id": "R5-04",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "Ms. Chen has worked at the company ______ 2019.",
+    "options": [
+      "for",
+      "since",
+      "during",
+      "while"
+    ],
+    "answer": 1,
+    "explanation": "Use “since” with a starting point in time (2019)."
+  },
+  {
+    "id": "R5-05",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "The new software is more efficient ______ the previous version.",
+    "options": [
+      "than",
+      "then",
+      "that",
+      "as"
+    ],
+    "answer": 0,
+    "explanation": "Comparative adjective “more efficient” is followed by “than”."
+  },
+  {
+    "id": "R5-06",
+    "part": "Part 5 · Incomplete Sentences",
+    "type": "reading",
+    "question": "Please contact the reception desk if you require ______ assistance.",
+    "options": [
+      "farther",
+      "further",
+      "farthest",
+      "furthestly"
+    ],
+    "answer": 1,
+    "explanation": "“Further assistance” is a common expression meaning additional help."
+  },
+  {
+    "id": "R6-01",
+    "part": "Part 6 · Text Completion",
+    "type": "reading",
+    "passage": "To: All staff\nSubject: Office relocation\n\nOur department will move to the 8th floor on June 3. The moving company will transport large equipment, but employees should pack their personal belongings. Please label every box clearly so that it can be delivered to the correct desk. ______, remember to take your access card home on Friday.",
+    "question": "Choose the best word or phrase for the blank.",
+    "options": [
+      "Additionally",
+      "Despite",
+      "Instead of",
+      "Unless"
+    ],
+    "answer": 0,
+    "explanation": "“Additionally” introduces another instruction, which fits the context."
+  },
+  {
+    "id": "R6-02",
+    "part": "Part 6 · Text Completion",
+    "type": "reading",
+    "passage": "To: All staff\nSubject: Office relocation\n\nOur department will move to the 8th floor on June 3. The moving company will transport large equipment, but employees should pack their personal belongings. Please label every box clearly so that it can be delivered to the correct desk. ______, remember to take your access card home on Friday.",
+    "question": "What are employees asked to do with their boxes?",
+    "options": [
+      "Leave them unlabeled.",
+      "Deliver them to the 8th floor.",
+      "Label them clearly.",
+      "Give them to the moving company."
+    ],
+    "answer": 2,
+    "explanation": "The notice asks employees to label every box clearly."
+  },
+  {
+    "id": "R7-01",
+    "part": "Part 7 · Reading Comprehension",
+    "type": "reading",
+    "passage": "To: Jordan Lee\nFrom: Facilities Department\nSubject: Meeting room renovation\n\nThe Cedar meeting room will be unavailable from May 12 through May 15 while new video equipment is installed. Teams that have already reserved the room should contact Facilities to arrange an alternative location. The room is expected to reopen on May 16.",
+    "question": "Why will the Cedar meeting room be unavailable?",
+    "options": [
+      "It is being repainted.",
+      "New video equipment is being installed.",
+      "The building will be closed.",
+      "A conference is taking place."
+    ],
+    "answer": 1,
+    "explanation": "The email states that new video equipment is being installed."
+  },
+  {
+    "id": "R7-02",
+    "part": "Part 7 · Reading Comprehension",
+    "type": "reading",
+    "passage": "To: Jordan Lee\nFrom: Facilities Department\nSubject: Meeting room renovation\n\nThe Cedar meeting room will be unavailable from May 12 through May 15 while new video equipment is installed. Teams that have already reserved the room should contact Facilities to arrange an alternative location. The room is expected to reopen on May 16.",
+    "question": "What should teams with reservations do?",
+    "options": [
+      "Cancel their projects.",
+      "Contact the Facilities Department.",
+      "Move their meetings to May 16.",
+      "Bring their own video equipment."
+    ],
+    "answer": 1,
+    "explanation": "Reserved teams are instructed to contact Facilities to arrange another location."
+  },
+  {
+    "id": "V-01",
+    "part": "Vocabulary",
+    "type": "vocabulary",
+    "question": "What is the meaning of “reimburse”?",
+    "options": [
+      "Hoàn tiền / bồi hoàn",
+      "Tuyển dụng",
+      "Trì hoãn",
+      "Phân phối"
+    ],
+    "answer": 0,
+    "explanation": "Reimburse (v): to pay someone back for money they have spent — hoàn tiền, bồi hoàn."
+  },
+  {
+    "id": "V-02",
+    "part": "Vocabulary",
+    "type": "vocabulary",
+    "question": "Choose the English word for “cuộc hẹn”.",
+    "options": [
+      "Invoice",
+      "Appointment",
+      "Shipment",
+      "Deadline"
+    ],
+    "answer": 1,
+    "explanation": "Appointment (n): cuộc hẹn, lịch hẹn."
+  },
+  {
+    "id": "V-03",
+    "part": "Vocabulary",
+    "type": "vocabulary",
+    "question": "What does “eligible” mean?",
+    "options": [
+      "Có đủ điều kiện",
+      "Có sẵn",
+      "Có trách nhiệm",
+      "Có lợi nhuận"
+    ],
+    "answer": 0,
+    "explanation": "Eligible (adj): qualified or allowed to do or receive something — đủ điều kiện."
+  },
+  {
+    "id": "V-04",
+    "part": "Vocabulary",
+    "type": "vocabulary",
+    "question": "Choose the best meaning of “outstanding” in a business context: “The invoice is outstanding.”",
+    "options": [
+      "Đã thanh toán",
+      "Quá hạn / chưa thanh toán",
+      "Được giảm giá",
+      "Đã hủy"
+    ],
+    "answer": 1,
+    "explanation": "An outstanding invoice is one that has not yet been paid."
+  },
+  {
+    "id": "V-05",
+    "part": "Vocabulary",
+    "type": "vocabulary",
+    "question": "Choose the English word for “nhà cung cấp”.",
+    "options": [
+      "Supplier",
+      "Applicant",
+      "Supervisor",
+      "Recipient"
+    ],
+    "answer": 0,
+    "explanation": "Supplier (n): a person or company that provides goods or services — nhà cung cấp."
+  }
+]
