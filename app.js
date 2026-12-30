@@ -1,4 +1,5 @@
-const questions = window.TOEIC_QUESTIONS || [];
+(async function initToeicSpark(){
+const questions = await fetch('./data/questions.json').then(r => { if (!r.ok) throw new Error('Không tải được ngân hàng câu hỏi'); return r.json(); });
 const state = {view:'dashboard', filters:{listening:'all',reading:'all'}, indexes:{listening:0,reading:0,vocabulary:0}, sessions:{}, mock:[], mockIndex:0, mockAnswers:{}, mockEnd:null};
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
@@ -61,3 +62,5 @@ function finishMock(){
  $('#retryMock').onclick=()=>{$('#mockArea').innerHTML='<div class="mock-intro"><div class="mock-emoji">🏁</div><h3>Sẵn sàng thử sức?</h3><p>10 câu hỏi ngẫu nhiên · 12 phút</p><button class="primary-btn" id="startMock">Bắt đầu thi thử →</button></div>';$('#startMock').onclick=startMock};
 }
 updateStats();showView('dashboard');
+
+})();

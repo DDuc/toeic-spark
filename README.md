@@ -8,23 +8,21 @@ Website luyện TOEIC cá nhân (mục tiêu 650–750), responsive cho máy tí
 - Reading Part 5–7: câu hỏi ngữ pháp, hoàn thành văn bản, đọc hiểu.
 - Vocabulary: chọn nghĩa từ vựng TOEIC.
 - Quick Mock Test: 10 câu ngẫu nhiên, giới hạn 12 phút, chấm điểm và giải thích.
-- Lưu tiến độ bằng localStorage trên thiết bị, không cần tài khoản hay MySQL.
+- Lưu tiến độ bằng localStorage trên thiết bị, không cần tài khoản hay database.
 
-## Cài đặt trên XAMPP (Windows)
-1. Tải và cài XAMPP nếu máy chưa có.
-2. Giải nén thư mục `toeic_spark` vào `C:\xampp\htdocs\`.
-3. Mở XAMPP Control Panel, nhấn **Start** ở Apache.
-4. Mở trình duyệt và truy cập: `http://localhost/toeic_spark/`
-5. Không cần bật MySQL và không cần tạo database.
+## Đưa lên GitHub Pages
+1. Tải toàn bộ thư mục trong ZIP này lên repository GitHub.
+2. Giữ đúng cấu trúc thư mục: `index.html`, `assets/app.js`, `assets/style.css`, `data/questions.json`.
+3. Vào Settings → Pages, chọn Deploy from a branch, branch `main`, folder `/ (root)`.
+4. Truy cập URL GitHub Pages của repository.
 
-## Cấu trúc thư mục
-- `index.php`: trang chính, nạp ngân hàng câu hỏi.
+## Cấu trúc
+- `index.html`: trang chính.
 - `assets/style.css`: giao diện responsive.
 - `assets/app.js`: điều hướng, làm bài, chấm điểm, lưu tiến độ, thi thử.
 - `data/questions.json`: ngân hàng câu hỏi mẫu.
 
 ## Lưu ý
-- Dữ liệu học tập được lưu trong localStorage của trình duyệt hiện tại. Nếu xóa dữ liệu trình duyệt hoặc dùng thiết bị/trình duyệt khác, tiến độ sẽ không tự đồng bộ.
-- Listening hiện dùng giọng đọc tiếng Anh có sẵn trong thiết bị/trình duyệt (Speech Synthesis), không phải audio thu âm TOEIC chính thức. Chất lượng giọng đọc tùy thiết bị.
-- Đây là bộ câu hỏi luyện tập tự biên soạn để học và làm quen dạng bài, không phải đề thi TOEIC chính thức. Có thể bổ sung thêm câu hỏi bằng cách thêm object theo cấu trúc trong `data/questions.json`.
-- Nếu Google Fonts không tải được, website vẫn sử dụng font dự phòng trên thiết bị.
+- Tiến độ được lưu trong localStorage của trình duyệt hiện tại; không tự đồng bộ giữa thiết bị hoặc trình duyệt.
+- Listening dùng giọng đọc tiếng Anh có sẵn trong thiết bị/trình duyệt (Speech Synthesis), không phải audio thu âm TOEIC chính thức.
+- Đây là bộ câu hỏi luyện tập tự biên soạn, không phải đề thi TOEIC chính thức.
